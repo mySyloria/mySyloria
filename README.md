@@ -1,16 +1,44 @@
-## Hi there 👋
+# Syloria - Material Safety, Acoustic & Electrical Care Standards
 
-<!--
-**mySyloria/mySyloria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Good for you. Just for you.**
+> Personal self-care should feel easy, honest, and completely private - made with lab-verified silicone, never overpriced, and designed around real life.
 
-Here are some ideas to get you started:
+This repository publishes public material-safety verification summaries, low-voltage rechargeable care specifications, and plain-box fulfillment standards maintained by **Syloria** ([mysyloria.com](https://mysyloria.com/)).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 1. 2026 Independent Third-Party Lab Verification Summary
+
+All raw body-safe silicone compounds and finished rechargeable electronics undergo independent third-party screening. Full downloadable lab reports are publicly hosted on our [Materials & Safety Transparency Page](https://mysyloria.com/pages/materials-and-safety).
+
+| Compliance Standard / Suite | Lab Report ID | Issued | Key Tested Scope | Outcome |
+| --- | --- | --- | --- | --- |
+| **US FDA 21 CFR 177.2600** | `CANEC26007936701` | Apr 16, 2026 | Food-contact rubber total extractives (n-Hexane & distilled water reflux; water extractives: ND) | **PASS** |
+| **German LFGB & EU (EC) 1935/2004** | `CANEC26007940001` | Apr 16, 2026 | 6-part suite: odour/taste (0), colour release, PAHs, hazardous bisphenols (EU 2024/3190), VOM, Pb/Cd | **ALL 6 PASS** |
+| **EU REACH SVHC (ECHA Feb 2026)** | `CANEC26007930703` | Apr 16, 2026 | 253 Candidate List SVHCs + 1 Potential SVHC (<= 0.1% w/w threshold) | **PASS** |
+| **EU RoHS 2.0 (EU) 2015/863** | `CANEC26007930701` | Apr 16, 2026 | All 10 restricted heavy metals & phthalates (Pb, Hg, Cd, Cr(VI), PBB, PBDE, DEHP, BBP, DBP, DIBP) | **PASS (ND)** |
+| **US California Proposition 65** | `CANEC26007930709` | Apr 16, 2026 | Lead (ND), Cadmium (ND), and Prop 65 regulated phthalates | **PASS** |
+| **16-Phthalates Screen (EN 14372)** | `CANEC26007930707` | Apr 16, 2026 | GC-MS screening across 16 phthalate plasticizers | **ALL 16 ND** |
+| **Halogen Screen (EN 14582)** | `CANEC26007930705` | Apr 16, 2026 | Ion chromatography: Cl (ND), Br (ND), I (ND); Fluorine 40 mg/kg | **VERIFIED** |
+| **Finished-Device EU RoHS 2.0 & EN IEC 63000** | `PTC26091515201C-EN01` | Oct 10, 2026 | Full finished-device RoHS 2011/65/EU & (EU) 2015/863 verification (IEC 62321-1 to -8) | **PASS** |
+
+*Note: Raw material compliance testing to US FDA 21 CFR 177.2600 and German LFGB verifies silicone compound safety and does not represent FDA medical-device clearance.*
+
+---
+
+## 2. Electrical Charging & Water-Protection Quick Reference
+
+- **Low-Voltage USB-A (5V / 1A)** - Recommended for 2-pin magnetic and 2.5 mm DC pinhole rechargeable personal-care devices (typically 1.5-2 hours full charge; avoid unnegotiated high-wattage laptop bricks on legacy ports).
+- **Modern USB-C** - Supports regulated everyday phone and USB-C power adapters cleanly while keeping the port completely dry prior to charging.
+- **Ingress Protection Clarity** - We distinguish between **IPX7 waterproof** (seamless one-piece immersion & bath rinsing) and **IPX6 / water-resistant rinse-off** (keep open USB-C ports dry), paired with **under-50 dB** quiet acoustic engineering.
+
+---
+
+## 3. Official Resources & Documentation
+
+- **Official Website:** [https://mysyloria.com/](https://mysyloria.com/)
+- **SGS & RoHS Lab Reports:** [https://mysyloria.com/pages/materials-and-safety](https://mysyloria.com/pages/materials-and-safety)
+- **Wellness & Care Knowledge Base:** [https://mysyloria.com/blogs/journal](https://mysyloria.com/blogs/journal)
+- **Plain-Box Privacy Shipping Standard:** [https://mysyloria.com/pages/discreet-shipping](https://mysyloria.com/pages/discreet-shipping)
+- **24-Month Free Replacement Care:** [https://mysyloria.com/pages/warranty](https://mysyloria.com/pages/warranty)
+- **Care & Charging FAQ:** [https://mysyloria.com/pages/faq](https://mysyloria.com/pages/faq)
