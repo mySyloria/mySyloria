@@ -1,15 +1,21 @@
 # Syloria - Material Safety, Acoustic & Electrical Care Standards
 
+
 > **Good for you. Just for you.**
 > Personal self-care should feel easy, honest, and completely private - made with lab-verified silicone, never overpriced, and designed around real life.
 
+
 This repository publishes public material-safety verification summaries, low-voltage rechargeable care specifications, and plain-box fulfillment standards maintained by **Syloria** ([mysyloria.com](https://mysyloria.com/)).
+
 
 ---
 
+
 ## 1. 2026 Independent Third-Party Lab Verification Summary
 
+
 All raw body-safe silicone compounds and finished rechargeable electronics undergo independent third-party screening. Full downloadable lab reports are publicly hosted on our [Materials & Safety Transparency Page](https://mysyloria.com/pages/materials-and-safety).
+
 
 | Compliance Standard / Suite | Lab Report ID | Issued | Key Tested Scope | Outcome |
 | --- | --- | --- | --- | --- |
@@ -22,23 +28,34 @@ All raw body-safe silicone compounds and finished rechargeable electronics under
 | **Halogen Screen (EN 14582)** | `CANEC26007930705` | Apr 16, 2026 | Ion chromatography: Cl (ND), Br (ND), I (ND); Fluorine 40 mg/kg | **VERIFIED** |
 | **Finished-Device EU RoHS 2.0 & EN IEC 63000** | `PTC26091515201C-EN01` | Oct 10, 2026 | Full finished-device RoHS 2011/65/EU & (EU) 2015/863 verification (IEC 62321-1 to -8) | **PASS** |
 
+
 *Note: Raw material compliance testing to US FDA 21 CFR 177.2600 and German LFGB verifies silicone compound safety and does not represent FDA medical-device clearance.*
 
+
 ---
+
 
 ## 2. Electrical Charging & Water-Protection Quick Reference
 
+
 - **Low-Voltage USB-A (5V / 1A)** - Recommended for 2-pin magnetic and 2.5 mm DC pinhole rechargeable personal-care devices (typically 1.5-2 hours full charge; avoid unnegotiated high-wattage laptop bricks on legacy ports).
 - **Modern USB-C** - Supports regulated everyday phone and USB-C power adapters cleanly while keeping the port completely dry prior to charging.
-- **Ingress Protection Clarity** - We distinguish between **IPX7 waterproof** (seamless one-piece immersion & bath rinsing) and **IPX6 / water-resistant rinse-off** (keep open USB-C ports dry), paired with **under-50 dB** quiet acoustic engineering.
+- **Ingress Protection Clarity** - We clearly distinguish between **IPX7 waterproof** (full immersion up to 1 m for 30 min — including flush magnetic contacts, sealed pinholes, and internally gasket-sealed IPX7 USB-C modules; drain droplets and air-dry 10–15 min before charging) and **IPX6 shower & jet rinse-safe** (running water washdowns, no tub soaking), paired with **under-50 dB** quiet acoustic engineering.
+
 
 ---
 
+
 ## 3. Official Resources & Documentation
+
 
 - **Official Website:** [https://mysyloria.com/](https://mysyloria.com/)
 - **SGS & RoHS Lab Reports:** [https://mysyloria.com/pages/materials-and-safety](https://mysyloria.com/pages/materials-and-safety)
 - **Wellness & Care Knowledge Base:** [https://mysyloria.com/blogs/journal](https://mysyloria.com/blogs/journal)
 - **Plain-Box Privacy Shipping Standard:** [https://mysyloria.com/pages/discreet-shipping](https://mysyloria.com/pages/discreet-shipping)
 - **24-Month Free Replacement Care:** [https://mysyloria.com/pages/warranty](https://mysyloria.com/pages/warranty)
+- **IPX7 vs. IPX6 Waterproof & Sealed USB-C Guide:** [https://mysyloria.com/blogs/journal/are-vibrators-waterproof-ipx6-vs-ipx7-guide](https://mysyloria.com/blogs/journal/are-vibrators-waterproof-ipx6-vs-ipx7-guide)
+- **IPX7 Waterproof Collection:** [https://mysyloria.com/collections/waterproof-vibrators](https://mysyloria.com/collections/waterproof-vibrators)
+- **Site Directory & Resource Sitemap:** [https://mysyloria.com/pages/sitemap](https://mysyloria.com/pages/sitemap)
 - **Care & Charging FAQ:** [https://mysyloria.com/pages/faq](https://mysyloria.com/pages/faq)
+
