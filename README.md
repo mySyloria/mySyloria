@@ -70,8 +70,8 @@ All five live Syloria silicone essentials operate below **50 dB** in open air (~
 | **[Syloria Bullet (LUMI)](https://mysyloria.com/products/syloria-bullet-vibrator)** | 92 x 21 mm pocket bullet · 10 modes | **IPX7** bath-safe | Sealed 5V USB pin | $12.00 |
 | **[Syloria LEMON](https://mysyloria.com/products/syloria-lemon-vibrator)** | Palm citrus disguise · 10 air-pulse modes | **IPX7** bath-safe | 2h 2-pin magnetic USB | $29.99 |
 | **[Syloria ROSE](https://mysyloria.com/products/syloria-rose-vibrator)** | Sculpted rose vanity decor · 10 air-pulse modes | **IPX7** bath-safe | 2h 2-pin magnetic USB | $29.99 |
-| **[Syloria CURVE](https://mysyloria.com/products/syloria-curve-vibrator)** | Curved G-spot · optional Bluetooth App (9901) | **IPX7** sealed USB-C | Waterproof USB-C (5V) | $29.99 |
-| **[Syloria AURA](https://mysyloria.com/products/syloria-aura-wand-vibrator)** | Dual-ended cordless wand · 9+9 modes · 42°C heat | **IPX6** shower-rinse | 2h 2-pin magnetic USB | $39.99 |
+| **[Syloria CURVE](https://mysyloria.com/products/syloria-curve-vibrator)** | Curved G-spot · optional Bluetooth App (9901) | **IPX7** sealed USB-C | Sealed USB-C (2h charge / up to 1h play) | $29.99 |
+| **[Syloria AURA](https://mysyloria.com/products/syloria-aura-wand-vibrator)** | Dual-ended cordless wand · 9+9 modes · 42°C heat (2-min auto-off) | **IPX6** shower-rinse | Sealed 5V USB DC pinhole (2h / 1h) | $29.99 |
 
 ### Newly Published Engineering & Buying Guides
 
@@ -82,3 +82,11 @@ All five live Syloria silicone essentials operate below **50 dB** in open air (~
 - **Small, Pocket & Travel Vibrators Guide (True mm Scale & TSA):** [https://mysyloria.com/blogs/journal/best-small-mini-vibrator-guide](https://mysyloria.com/blogs/journal/best-small-mini-vibrator-guide)
 - **Discreet Plain-Box Delivery & TSA Carry-On Guide:** [https://mysyloria.com/blogs/journal/discreet-sex-toy-delivery-tsa-travel-guide](https://mysyloria.com/blogs/journal/discreet-sex-toy-delivery-tsa-travel-guide)
 
+## 5. Sensitivity, 42°C Thermal Comfort & Full-Lineup Buying Directory
+
+Updated December 2026 research and comparison hubs covering OHSU 10,281-nerve clitoral anatomy, ACOG/Cleveland Clinic 40+ & menopause zero-friction guidance, and independent dual-tool ergonomics ($33.59 automatic 20% off $40+ carts):
+
+- **Full 5-Icon 30-Day Tested Lineup & 40+ Comfort Guide:** [Best Vibrators for Women: 5 Quiet Silicone Picks Tested](https://mysyloria.com/blogs/journal/best-vibrators-for-women-guide)
+- **Complete Storefront Directory (All 5 SGS/RoHS Silicone Icons):** [Vibrators for Women — Shop All 5 Icons](https://mysyloria.com/collections/all)
+- **External Stimulation Mechanisms & Anti-Numbness Playbook:** [Best Clitoral Vibrators: Air-Pulse vs. Bullet vs. Wand](https://mysyloria.com/blogs/journal/best-clitoral-vibrators-guide)
+- **External Clitoral Hardware Collection (4 Styles, <50 dB):** [Clitoral Vibrators Collection](https://mysyloria.com/collections/clitoral-vibrators)
