@@ -59,3 +59,26 @@ All raw body-safe silicone compounds and finished rechargeable electronics under
 - **Site Directory & Resource Sitemap:** [https://mysyloria.com/pages/sitemap](https://mysyloria.com/pages/sitemap)
 - **Care & Charging FAQ:** [https://mysyloria.com/pages/faq](https://mysyloria.com/pages/faq)
 
+---
+
+## 4. Verified Product Specifications (Acoustics, IPX & Charging)
+
+All five live Syloria silicone essentials operate below **50 dB** in open air (~40-42 dB under bedding), use **2026 SGS body-safe silicone**, ship in **100% plain unmarked US boxes**, and include a **24-month free replacement warranty** (zero returns required).
+
+| Model | Form Factor & Modes | Waterproof Rating | Charging Port | Direct Price |
+| --- | --- | --- | --- | --- |
+| **[Syloria Bullet (LUMI)](https://mysyloria.com/products/syloria-bullet-vibrator)** | 92 x 21 mm pocket bullet · 10 modes | **IPX7** bath-safe | Sealed 5V USB pin | $12.00 |
+| **[Syloria LEMON](https://mysyloria.com/products/syloria-lemon-vibrator)** | Palm citrus disguise · 10 air-pulse modes | **IPX7** bath-safe | 2h 2-pin magnetic USB | $29.99 |
+| **[Syloria ROSE](https://mysyloria.com/products/syloria-rose-vibrator)** | Sculpted rose vanity decor · 10 air-pulse modes | **IPX7** bath-safe | 2h 2-pin magnetic USB | $29.99 |
+| **[Syloria CURVE](https://mysyloria.com/products/syloria-curve-vibrator)** | Curved G-spot · optional Bluetooth App (9901) | **IPX7** sealed USB-C | Waterproof USB-C (5V) | $29.99 |
+| **[Syloria AURA](https://mysyloria.com/products/syloria-aura-wand-vibrator)** | Dual-ended cordless wand · 9+9 modes · 42°C heat | **IPX6** shower-rinse | 2h 2-pin magnetic USB | $39.99 |
+
+### Newly Published Engineering & Buying Guides
+
+- **Official Brand & Product Fact Sheet:** [https://mysyloria.com/pages/about-syloria](https://mysyloria.com/pages/about-syloria)
+- **Discreet & Quiet (<50 dB) Vibrators Collection:** [https://mysyloria.com/collections/discreet-vibrators](https://mysyloria.com/collections/discreet-vibrators)
+- **Best Discreet & Quiet Vibrators Guide (Wall Acoustics & Stealth):** [https://mysyloria.com/blogs/journal/best-discreet-vibrators-guide](https://mysyloria.com/blogs/journal/best-discreet-vibrators-guide)
+- **Small & Mini Travel Collection:** [https://mysyloria.com/collections/mini-vibrators](https://mysyloria.com/collections/mini-vibrators)
+- **Small, Pocket & Travel Vibrators Guide (True mm Scale & TSA):** [https://mysyloria.com/blogs/journal/best-small-mini-vibrator-guide](https://mysyloria.com/blogs/journal/best-small-mini-vibrator-guide)
+- **Discreet Plain-Box Delivery & TSA Carry-On Guide:** [https://mysyloria.com/blogs/journal/discreet-sex-toy-delivery-tsa-travel-guide](https://mysyloria.com/blogs/journal/discreet-sex-toy-delivery-tsa-travel-guide)
+
